@@ -1,3 +1,5 @@
+import { appUrl } from "../lib/urls";
+
 function CTA() {
   return (
     <section className=" py-20 border-t border-white/5">
@@ -16,9 +18,12 @@ function CTA() {
           <p className="text-center text-neutral-400 mt-4 text-sm font-sans italic">
             Free forever. No credit card required.
           </p>
-          <button className="mt-6 bg-primary text-white px-8 py-2 rounded-3xl font-nunito italic cursor-pointer hover:bg-primary/80">
+          <a
+            href={appUrl("/signup")}
+            className="mt-6 bg-primary text-white px-8 py-2 rounded-3xl font-nunito italic cursor-pointer hover:bg-primary/80"
+          >
             Get started free →
-          </button>
+          </a>
         </div>
 
         <div className="hidden absolute w-100 h-100 left-10 top-30 border-30 border-secondary rounded-full md:block"></div>

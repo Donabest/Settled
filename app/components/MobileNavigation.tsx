@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { navLinks } from "../lib/type";
+import { appUrl } from "../lib/urls";
 
 type props = {
   navLinks: navLinks[];
@@ -34,8 +35,8 @@ function MobileNavigation({ open, navLinks, close }: props) {
               <Link href={navlink.to}>{navlink.link}</Link>
             </motion.li>
           ))}
-          <li className="text-[17px] transition-color py-2  px-4 text-muted cursor-pointer rounded-lg hover:bg-surface hover:text-white">
-            log in
+          <li className="text-[17px] transition-color py-2 px-4 text-muted cursor-pointer rounded-lg hover:bg-surface hover:text-white" onClick={close}>
+            <a href={appUrl("/login")}>Log in</a>
           </li>
         </motion.ul>
       )}

@@ -2,8 +2,7 @@ import { ArrowRight } from "lucide-react";
 import CardOne from "./CardOne";
 import CardTwo from "./CardTwo";
 import Link from "next/link";
-
-const APP_URL = "http://localhost:3000";
+import { appUrl } from "../lib/urls";
 
 function Hero() {
   return (
@@ -22,14 +21,14 @@ function Hero() {
         </p>
 
         <div className="flex flex-col justify-center items-center space-y-4 mt-10 font-monserrat font-medium md:flex-row md:space-x-4 md:space-y-0">
-          <Link
-            href={`${APP_URL}/signup`}
+          <a
+            href={appUrl("/signup")}
             type="button"
             className="flex justify-center items-center gap-2  bg-black text-white px-6 py-4 rounded-sm hover:bg-black/80  cursor-pointer transition-all duration-250 ease-in-out hover:-translate-y-0.5 "
           >
             Get started free
             <ArrowRight size={15} />
-          </Link>
+          </a>
           <Link
             href="#HowItWorks"
             type="button"

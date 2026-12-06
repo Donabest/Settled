@@ -4,6 +4,7 @@ import { cn } from "../lib/utils";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import MobileNavigation from "./MobileNavigation";
+import { appUrl } from "../lib/urls";
 
 const Nav = [
   {
@@ -23,8 +24,6 @@ const Nav = [
     to: "#Pricing",
   },
 ];
-
-const APP_URL = "http://localhost:3000";
 
 function Navbar() {
   const [openNav, setOpenNav] = useState(false);
@@ -59,29 +58,29 @@ function Navbar() {
         </ul>
 
         <div className="hidden gap-3 font-nunito md:flex">
-          <Link
-            href={`${APP_URL}/login`}
+          <a
+            href={appUrl("/login")}
             className="shadow-sm px-6 py-1.5 cursor-pointer rounded-sm "
           >
             Login
-          </Link>
-          <Link
-            href={`${APP_URL}/signup`}
+          </a>
+          <a
+            href={appUrl("/signup")}
             className="flex items-center gap-2 px-6 py-1.5 bg-primary hover:bg-primary/90 text-white text-sm  cursor-pointer rounded-sm   "
           >
             Get Started
             <ArrowRight size={15} />
-          </Link>
+          </a>
         </div>
 
         <div className="flex items-center justify-center gap-4 md:hidden">
-          <button
-            type="button"
+          <a
+            href={appUrl("/signup")}
             className="flex items-center gap-2 p-3 bg-primary text-secondary text-sm  cursor-pointer rounded-sm  md:hidden "
           >
             Get Started
             <ArrowRight size={15} />
-          </button>
+          </a>
           <button
             title="button"
             className={cn(
