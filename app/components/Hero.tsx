@@ -6,7 +6,7 @@ import { appUrl } from "../lib/urls";
 
 function Hero() {
   return (
-    <header className="relative isolate mx-auto mt-50 max-w-7xl overflow-x-clip">
+    <header className="max-w-7xl  mx-auto mt-50">
       <div className="text-center space-y-4">
         <h1 className="text-6xl font-nunito font-medium text-center tracking-tight leading-16 md:leading-20 md:text-[6vw]">
           Stop Chasing Clients.<br></br>

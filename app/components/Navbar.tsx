@@ -29,7 +29,7 @@ function Navbar() {
   const [openNav, setOpenNav] = useState(false);
   const [activeNav, setActiveNav] = useState("Home");
   return (
-    <nav className="fixed inset-x-0 top-0 z-50 border-b border-white/5 bg-main/90 shadow-sm backdrop-blur-xl p-3">
+    <nav className="fixed inset-x-0 top-0 z-50 border-b border-white/5 bg-main/90 shadow-sm backdrop-blur-xl p-3 overflow-x-hidden">
       <div className="flex justify-between items-center py-4 px-5 max-w-7xl mx-auto md:px-8">
         <div className="font-syne font-semibold text-2xl italic tracking-tight text-shadow-lg transition-all duration-200 ease-in-out hover:scale-105">
           <Link href="/">
