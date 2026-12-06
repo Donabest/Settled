@@ -39,11 +39,11 @@ function Hero() {
         </div>
       </div>
 
-      <div className="pointer-events-none absolute left-0 top-[13%] w-44 translate-x-[-78%] -rotate-6 overflow-hidden sm:left-4 sm:w-52 sm:-translate-x-1/2 md:left-0 md:top-[50%] md:w-64 md:-translate-x-7">
+      <div className="pointer-events-none absolute left-0 top-[13%] hidden -rotate-6 md:block md:left-0 md:top-[50%] md:-translate-x-7">
         <CardOne />
       </div>
 
-      <div className="pointer-events-none absolute right-0 top-[82%] w-44 translate-x-[78%] -rotate-6 overflow-hidden sm:right-4 sm:w-52 sm:translate-x-1/2 md:right-0 md:top-[50%] md:w-64 md:translate-x-3">
+      <div className="pointer-events-none absolute right-0 top-[82%] hidden -rotate-6 md:block md:right-0 md:top-[50%]">
         <CardTwo />
       </div>
     </header>
