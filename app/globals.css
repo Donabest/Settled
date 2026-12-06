@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+body {
+  overflow-x: hidden !important;
+}
+
 :root {
   --background: #111318;
   --foreground: #f4f4f5;
@@ -33,7 +37,9 @@ body {
 }
 
 /* Keep native controls and browser defaults aligned with the dark site theme. */
-html { color-scheme: dark; }
+html {
+  color-scheme: dark;
+}
 
 @keyframes float {
   0%,
