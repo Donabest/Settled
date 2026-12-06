@@ -4,7 +4,7 @@ import Link from "next/link";
 function Footer() {
   const footerLinks = {
     Product: ["Features", "How it works", "Pricing"],
-    Company: ["About", "Faq"],
+    Company: ["Faq"],
   };
   return (
     <footer className="bg-black text-white border-t border-border py-12 mt-24">
