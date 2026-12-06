@@ -29,7 +29,7 @@ function Footer() {
               {links.map((link) => (
                 <li key={link}>
                   <Link
-                    href={`#${link === "How it works" ? "Howitworks" : link}`}
+                    href={`#${link === "How it works" ? "HowItWorks" : link}`}
                     className="text-sm  text-neutral-400  hover:text-white transition-colors"
                   >
                     {link}
