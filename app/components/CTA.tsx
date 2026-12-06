@@ -1,7 +1,7 @@
 function CTA() {
   return (
-    <section className=" py-20 border-t border-[#edf1f5]">
-      <div className="relative flex flex-col justify-center items-center bg-white p-16 rounded-3xl overflow-hidden">
+    <section className=" py-20 border-t border-white/5">
+      <div className="relative flex flex-col justify-center items-center bg-card p-16 rounded-3xl overflow-hidden">
         <div className="mb-10 font-sans text-sm border border-gray-300 px-6 py-1.5 rounded-2xl">
           let settled.
         </div>
@@ -21,10 +21,10 @@ function CTA() {
           </button>
         </div>
 
-        <div className="hidden absolute w-100 h-100 left-10 top-30 border-30 border-gray-50 rounded-full md:block"></div>
-        <div className="absolute w-100 h-100 right-10 top-60 border-30 border-gray-50 rounded-full md:top-30"></div>
-        <div className="hidden absolute left-8 top-1/2 -translate-y-1/2 w-48 h-64 rounded-2xl border-2 border-gray-200 opacity-30 rotate-[-8deg] md:block" />
-        <div className="hidden absolute right-8 top-1/2 -translate-y-1/2 w-48 h-64 rounded-2xl border-2 border-gray-200 opacity-30 rotate-[8deg] md:block" />
+        <div className="hidden absolute w-100 h-100 left-10 top-30 border-30 border-secondary rounded-full md:block"></div>
+        <div className="absolute w-100 h-100 right-10 top-60 border-30 border-secondary rounded-full md:top-30"></div>
+        <div className="hidden absolute left-8 top-1/2 -translate-y-1/2 w-48 h-64 rounded-2xl border-2 border-border opacity-30 rotate-[-8deg] md:block" />
+        <div className="hidden absolute right-8 top-1/2 -translate-y-1/2 w-48 h-64 rounded-2xl border-2 border-border opacity-30 rotate-[8deg] md:block" />
       </div>
     </section>
   );

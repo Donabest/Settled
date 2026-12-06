@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f8fafc;
-  --foreground: #0f172a;
+  --background: #111318;
+  --foreground: #f4f4f5;
 }
 
 @theme inline {
@@ -17,10 +17,13 @@
   --font-syne: var(--font-syne), monospace;
   --font-monserrat: var(--font-monserrat);
   --color-surface: #0f172a;
-  --color-border: #e2e8f0;
-  --color-muted: #64748b;
+  --color-border: #343843;
+  --color-muted: #9699a6;
   --color-primary: #00c853;
   --color-accent: #ffb300;
+  --color-secondary: #08090c;
+  --color-main: #111318;
+  --color-card: #0c0e13;
 }
 
 body {
@@ -28,6 +31,9 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Keep native controls and browser defaults aligned with the dark site theme. */
+html { color-scheme: dark; }
 
 @keyframes float {
   0%,

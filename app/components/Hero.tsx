@@ -3,6 +3,8 @@ import CardOne from "./CardOne";
 import CardTwo from "./CardTwo";
 import Link from "next/link";
 
+const APP_URL = "http://localhost:3000";
+
 function Hero() {
   return (
     <header className="max-w-7xl  mx-auto mt-50">
@@ -21,7 +23,7 @@ function Hero() {
 
         <div className="flex flex-col justify-center items-center space-y-4 mt-10 font-monserrat font-medium md:flex-row md:space-x-4 md:space-y-0">
           <Link
-            href=""
+            href={`${APP_URL}/signup`}
             type="button"
             className="flex justify-center items-center gap-2  bg-black text-white px-6 py-4 rounded-sm hover:bg-black/80  cursor-pointer transition-all duration-250 ease-in-out hover:-translate-y-0.5 "
           >
@@ -31,7 +33,7 @@ function Hero() {
           <Link
             href="#HowItWorks"
             type="button"
-            className="text-[#0F172A] px-8 py-4 border border-[#0F172A]/20 rounded-sm cursor-pointer shadow-2xs transition-all duration-250 ease-in-out hover:shadow-2xl hover:-translate-y-0.5 hover:bg-black/5 "
+            className="text-foreground px-8 py-4 border border-border rounded-sm cursor-pointer shadow-2xs transition-all duration-250 ease-in-out hover:shadow-2xl hover:-translate-y-0.5 hover:bg-card "
           >
             See how it works
           </Link>

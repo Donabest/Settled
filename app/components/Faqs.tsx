@@ -40,7 +40,7 @@ function Faqs() {
 
   return (
     <section id="Faq" className="pb-20">
-      <h3 className="w-fit mx-auto bg-blue-50 text-blue-600 text-sm font-nunito px-4 py-1 text-center">
+      <h3 className="w-fit mx-auto  text-sm font-nunito px-4 py-1 text-center">
         FAQ
       </h3>
       <div className="flex flex-col justify-center items-center space-y-2 mt-6">
@@ -57,7 +57,7 @@ function Faqs() {
         {questionAndAnswer.map((faq, index) => (
           <div
             key={faq.question}
-            className="border border-stone-100 bg-white/20 p-6 font-monserrat rounded-lg shadow-2xs"
+            className="border border-border bg-card/20 p-6 font-monserrat rounded-lg shadow-2xs"
           >
             <div className="flex justify-between items-center space-y-2">
               <h3 className="font-medium">{faq.question}</h3>

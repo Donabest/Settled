@@ -50,15 +50,15 @@ const steps = [
 
 function HowItWorks() {
   return (
-    <section id="HowItWorks" className="pb-32 pt-20 border-t border-[#edf1f5]">
+    <section id="HowItWorks" className="pb-32 pt-20 border-t border-white/5">
       <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
         <div className="lg:sticky lg:top-28 lg:h-fit">
-          <div className="flex w-fit items-center gap-2 rounded-full border border-accent/30 bg-accent/10 px-8 py-1.5 font-sans text-sm text-surface">
+          <div className="flex w-fit items-center gap-2 rounded-full border border-accent/30 bg-accent/10 px-8 py-1.5 font-sans text-sm text-foreground">
             <ListChecks size={14} /> How it works
           </div>
 
           <div className="my-8 space-y-4">
-            <h2 className="font-nunito text-5xl font-medium  tracking-tight text-surface md:text-[4vw]">
+            <h2 className="font-nunito text-5xl font-medium  tracking-tight text-foreground md:text-[4vw]">
               Four simple steps from done work to paid work.
             </h2>
             <p className="max-w-lg font-sans text-sm leading-6 text-muted">
@@ -91,7 +91,7 @@ function HowItWorks() {
             ) => (
               <article
                 key={title}
-                className="rounded-2xl border border-surface/10 bg-white px-8 py-5 shadow-2xl shadow-black/10 lg:sticky"
+                className="rounded-2xl border border-surface/10 bg-card px-8 py-5 shadow-2xl shadow-black/10 lg:sticky"
                 style={{
                   top: `${112 + index * 18}px`,
                   zIndex: index + 1,
@@ -108,7 +108,7 @@ function HowItWorks() {
                       </span>
                     </div>
 
-                    <h3 className="font-nunito text-3xl font-semibold leading-tight text-surface">
+                    <h3 className="font-nunito text-3xl font-semibold leading-tight text-foreground">
                       {title}
                     </h3>
                     <p className="mt-3 font-sans text-sm leading-6 text-muted">
@@ -117,13 +117,13 @@ function HowItWorks() {
                   </div>
 
                   <div className="rounded-xl border border-surface/10 bg-background p-4">
-                    <div className="rounded-xl bg-white p-4 shadow-2xl shadow-black/5">
-                      <div className="flex items-start justify-between border-b border-gray-100 pb-4">
+                    <div className="rounded-xl bg-card p-4 shadow-2xl shadow-black/5">
+                      <div className="flex items-start justify-between border-b border-border pb-4">
                         <div>
                           <p className="font-sans text-xs uppercase tracking-wide text-gray-400">
                             Step {step}
                           </p>
-                          <p className="mt-1 font-nunito text-xl font-semibold text-surface">
+                          <p className="mt-1 font-nunito text-xl font-semibold text-foreground">
                             {previewTitle}
                           </p>
                         </div>
@@ -137,7 +137,7 @@ function HowItWorks() {
                           <span className="font-sans text-sm text-muted">
                             {previewMeta}
                           </span>
-                          <span className="shrink-0 font-sans text-sm font-semibold text-surface">
+                          <span className="shrink-0 font-sans text-sm font-semibold text-foreground">
                             {previewAmount}
                           </span>
                         </div>
@@ -149,7 +149,7 @@ function HowItWorks() {
                               className={`h-2 rounded-full ${
                                 Number(item.step) <= Number(step)
                                   ? "bg-primary"
-                                  : "bg-gray-100"
+                                  : "bg-secondary"
                               }`}
                             />
                           ))}
@@ -160,11 +160,11 @@ function HowItWorks() {
                             <p className="font-sans text-xs text-gray-400">
                               Current status
                             </p>
-                            <p className="mt-1 font-sans text-sm font-semibold text-surface">
+                            <p className="mt-1 font-sans text-sm font-semibold text-foreground">
                               Ready for the next step
                             </p>
                           </div>
-                          <Send size={17} className="text-surface" />
+                          <Send size={17} className="text-foreground" />
                         </div>
                       </div>
                     </div>

@@ -13,7 +13,7 @@ function MobileNavigation({ open, navLinks, close }: props) {
     <AnimatePresence>
       {open && (
         <motion.ul
-          className="container space-y-2 p-6 font-monserrat font-medium border-t border-t-gray-300/50 md:hidden"
+          className="mx-auto max-w-7xl space-y-2 border-border bg-main px-5 py-4 font-monserrat font-medium border-t border-t-border md:hidden"
           initial={{ y: -50, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           exit={{ x: -50, opacity: 0 }}
@@ -21,7 +21,7 @@ function MobileNavigation({ open, navLinks, close }: props) {
           {navLinks.map((navlink, i) => (
             <motion.li
               key={i}
-              className="text-[17px] transition-color py-2 px-4 text-muted cursor-pointer rounded-lg  hover:bg-gray-200 hover:text-black"
+              className="text-[17px] transition-color py-2 px-4 text-muted cursor-pointer rounded-lg  hover:bg-surface hover:text-white"
               whileHover={{
                 y: -1.5,
               }}
@@ -34,7 +34,7 @@ function MobileNavigation({ open, navLinks, close }: props) {
               <Link href={navlink.to}>{navlink.link}</Link>
             </motion.li>
           ))}
-          <li className="text-[17px] transition-color py-2  px-4 text-muted cursor-pointer rounded-lg hover:bg-gray-200 hover:text-black">
+          <li className="text-[17px] transition-color py-2  px-4 text-muted cursor-pointer rounded-lg hover:bg-surface hover:text-white">
             log in
           </li>
         </motion.ul>

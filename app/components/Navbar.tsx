@@ -23,58 +23,61 @@ const Nav = [
     to: "#Pricing",
   },
 ];
+
+const APP_URL = "http://localhost:3000";
+
 function Navbar() {
   const [openNav, setOpenNav] = useState(false);
   const [activeNav, setActiveNav] = useState("Home");
   return (
-    <nav className="fixed top-0 left-0 right-0 z-99 bg-[#f8fafc]/70  shadow-xs backdrop-blur-lg ">
-      <div className="flex justify-between items-center py-6 px-10 max-w-6xl mx-auto md:px-8">
+    <nav className="fixed inset-x-0 top-0 z-50 border-b border-white/5 bg-main/90 shadow-sm backdrop-blur-xl p-3">
+      <div className="flex justify-between items-center py-4 px-5 max-w-7xl mx-auto md:px-8">
         <div className="font-syne font-semibold text-2xl italic tracking-tight text-shadow-lg transition-all duration-200 ease-in-out hover:scale-105">
           <Link href="/">
             Sett<span className="text-[#00C853]">✓</span>ed
           </Link>
         </div>
 
-        <ul className="hidden space-x-6 font-monserrat font-medium  md:flex ">
+        <ul className="hidden gap-8 font-monserrat font-medium  md:flex ">
           {Nav.map((navlink) => (
             <li
               key={navlink.to}
               onClick={() => setActiveNav(navlink.link)}
               className={cn(
-                activeNav === navlink.link ? "text-[#0F172A]" : "text-muted",
-                "group relative hover:text-[#0F172A] ",
+                activeNav === navlink.link ? "text-foreground" : "text-muted",
+                "group relative hover:text-foreground ",
               )}
             >
               <Link href={navlink.to}>{navlink.link}</Link>
               <span
                 className={
-                  "absolute bottom-0 left-0 h-[1.5px] w-0 bg-[#0F172A] transition-all duration-300 group-hover:w-full"
+                  "absolute bottom-0 left-0 h-[1.5px] w-0 bg-primary transition-all duration-300 group-hover:w-full"
                 }
               ></span>
             </li>
           ))}
         </ul>
 
-        <div className="hidden space-x-4 font-nunito md:flex">
-          <button
-            type="button"
+        <div className="hidden gap-3 font-nunito md:flex">
+          <Link
+            href={`${APP_URL}/login`}
             className="shadow-sm px-6 py-1.5 cursor-pointer rounded-sm "
           >
             Login
-          </button>
-          <button
-            type="button"
-            className="flex items-center gap-2 px-6 py-1.5 bg-black/90 text-white text-sm  cursor-pointer rounded-sm   "
+          </Link>
+          <Link
+            href={`${APP_URL}/signup`}
+            className="flex items-center gap-2 px-6 py-1.5 bg-primary hover:bg-primary/90 text-white text-sm  cursor-pointer rounded-sm   "
           >
             Get Started
             <ArrowRight size={15} />
-          </button>
+          </Link>
         </div>
 
         <div className="flex items-center justify-center gap-4 md:hidden">
           <button
             type="button"
-            className="flex items-center gap-2 p-3 bg-black text-white text-sm  cursor-pointer rounded-sm  md:hidden "
+            className="flex items-center gap-2 p-3 bg-primary text-secondary text-sm  cursor-pointer rounded-sm  md:hidden "
           >
             Get Started
             <ArrowRight size={15} />

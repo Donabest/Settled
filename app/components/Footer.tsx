@@ -7,7 +7,7 @@ function Footer() {
     Company: ["About", "Faq"],
   };
   return (
-    <footer className="bg-black text-white border-t border-gray-100 py-12 mt-24">
+    <footer className="bg-black text-white border-t border-border py-12 mt-24">
       <div className="max-w-6xl mx-auto px-10 flex flex-col gap-8 md:gap-4 md:grid md:grid-cols-4">
         <div className="space-y-3">
           <div className="font-syne font-semibold text-2xl italic tracking-tight text-shadow-lg">
@@ -56,7 +56,7 @@ function Footer() {
             />
             <label
               htmlFor="news"
-              className=" absolute right-4 top-2 flex justify-center items-center bg-white text-muted px-2 py-0.5 rounded-3xl cursor-pointer hover:text-black "
+              className=" absolute right-4 top-2 flex justify-center items-center bg-card text-muted px-2 py-0.5 rounded-3xl cursor-pointer hover:text-foreground "
             >
               Subscribe <ArrowRight size={10} />
             </label>

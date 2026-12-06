@@ -84,14 +84,14 @@ const plans = [
 
 function Pricing() {
   return (
-    <section id="Pricing" className=" pb-32 pt-20 border-t border-[#edf1f5]">
+    <section id="Pricing" className=" pb-32 pt-20 border-t border-white/5">
       <div className="mx-auto max-w-3xl text-center">
-        <div className="mx-auto flex w-fit items-center gap-2 rounded-full border border-surface/20 px-8 py-1.5 font-sans text-sm text-surface">
+        <div className="mx-auto flex w-fit items-center gap-2 rounded-full border border-surface/20 px-8 py-1.5 font-sans text-sm text-foreground">
           <LayoutDashboard size={14} /> Pricing
         </div>
 
         <div className="mt-8 space-y-4">
-          <h2 className="font-nunito text-5xl font-medium leading-14 tracking-tight text-surface md:text-6xl">
+          <h2 className="font-nunito text-5xl font-medium leading-14 tracking-tight text-foreground md:text-6xl">
             Start free, upgrade when invoices become serious.
           </h2>
           <p className="mx-auto max-w-xl font-sans text-sm leading-6 text-muted">
@@ -106,7 +106,7 @@ function Pricing() {
           {planFeature.map((feature) => (
             <div
               key={feature.title}
-              className="flex flex-col bg-white px-8 py-4 space-y-2 rounded-lg shadow-lg"
+              className="flex flex-col bg-card px-8 py-4 space-y-2 rounded-lg shadow-lg"
             >
               <div className="mb-8">{feature.icon}</div>
               <div className="font-bold font-nunito">{feature.title}</div>
@@ -132,20 +132,20 @@ function Pricing() {
                   "relative rounded-2xl border p-5 shadow-2xl shadow-black/10 ",
                   featured
                     ? "border-surface bg-surface text-white"
-                    : "border-gray-300/50 bg-zinc-100 text-surface",
+                    : "border-border bg-card text-foreground",
                 )}
               >
                 {featured && (
-                  <div className="absolute right-5 top-5 flex items-center gap-2 rounded-full bg-primary px-3 py-1 font-sans text-xs font-medium text-surface">
+                  <div className="absolute right-5 top-5 flex items-center gap-2 rounded-full bg-primary px-3 py-1 font-sans text-xs font-medium text-foreground">
                     <BadgeCheck size={13} /> Best value
                   </div>
                 )}
-                <div className="bg-white p-6 shadow-lg rounded-2xl space-y-3">
+                <div className="bg-card p-6 shadow-lg rounded-2xl space-y-3">
                   <div
                     className={cn(
                       "flex h-8 w-8 items-center justify-center rounded-full",
                       featured
-                        ? "bg-white/10 text-primary"
+                        ? "bg-card/10 text-primary"
                         : "bg-primary/10 text-primary",
                     )}
                   >
@@ -185,8 +185,8 @@ function Pricing() {
                     className={cn(
                       " flex w-full items-center justify-center gap-2 rounded-full px-5 py-3 font-sans text-sm font-medium transition-colors cursor-pointer",
                       featured
-                        ? "bg-primary text-surface hover:bg-primary/90"
-                        : "border border-surface/10 text-surface hover:bg-surface/5",
+                        ? "bg-primary text-foreground hover:bg-primary/90"
+                        : "border border-surface/10 text-foreground hover:bg-surface/5",
                     )}
                   >
                     {button}
@@ -197,7 +197,7 @@ function Pricing() {
                 <div
                   className={cn(
                     "my-4 h-px ",
-                    featured ? "bg-white/10" : "bg-gray-100",
+                    featured ? "bg-card/10" : "bg-secondary",
                   )}
                 />
 
